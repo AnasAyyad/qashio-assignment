@@ -40,9 +40,7 @@ export default function CategorySelect({
   const isDisabled = Boolean(
     disabled || (!includeAllOption && isEmpty && !search),
   );
-  const resolvedHelperText =
-    helperText ??
-    (isEmpty && !includeAllOption ? "No categories yet" : undefined);
+  
 
   const renderValue = (selected: unknown) => {
     if (!selected) {
@@ -75,7 +73,6 @@ export default function CategorySelect({
           setSearch("");
         }}
         error={error}
-        helperText={resolvedHelperText}
         size={size}
         fullWidth={fullWidth}
         disabled={isDisabled}
