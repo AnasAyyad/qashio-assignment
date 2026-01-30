@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next / React
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Nest / TS
+dist/
+tsconfig.tsbuildinfo
+
+# Env
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.pid
